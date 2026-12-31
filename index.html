@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Richard Race Team — a virtual motorsport team.">
   <title>Richard Race Team | Virtual Motorsport Team</title>
-  <link rel="stylesheet" href="css/style.css?v=3">
+  <link rel="stylesheet" href="css/style.css?v=4">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -15,7 +15,7 @@
     </a>
     <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="nav">☰</button>
     <nav class="nav" id="nav" aria-label="Main navigation">
-      <a href="#team">TEAM</a><button class="nav-car-toggle" type="button" id="nav-car-toggle" aria-expanded="false" aria-controls="featured-car">CAR</button><a href="#championship">CHAMPIONSHIP</a><a href="#results">RESULTS</a>
+      <a href="#team">TEAM</a><button class="nav-car-toggle" type="button" id="nav-car-toggle" aria-expanded="false" aria-controls="garage-list">CAR</button><a href="#championship">CHAMPIONSHIP</a><a href="#results">RESULTS</a>
     </nav>
   </header>
 
@@ -112,27 +112,197 @@
         <details class="garage-details" id="garage-details">
           <summary class="garage-toggle">
             <span>CAR</span>
-            <span class="garage-toggle-label when-closed">Show car</span>
-            <span class="garage-toggle-label when-open">Hide car</span>
+            <span class="garage-toggle-label when-closed">Show all 5 cars</span>
+            <span class="garage-toggle-label when-open">Hide all cars</span>
             <span class="garage-toggle-icon" aria-hidden="true">+</span>
           </summary>
-          <article class="car-feature" id="featured-car">
-            <div class="car-photo">
-              <img src="assets/images/cars/nissan-gt-r-nismo-gt3.jpg" width="5160" height="3440" alt="Nissan GT-R NISMO GT3 endurance race car" loading="lazy">
-            </div>
-            <div class="car-info">
-              <p class="eyebrow">NISSAN NISMO · 2018</p>
-              <h3>Nissan GT-R NISMO GT3</h3>
-              <p class="muted">A 3.8-litre VR38DETT twin-turbo V6, a sequential gearbox and rear-wheel drive.</p>
-              <div class="spec-grid">
-                <div><small>CLASS</small><b>GT3 / Endurance</b></div>
-                <div><small>POWER</small><b>Over 550 PS</b></div>
-                <div><small>TOP SPEED</small><b>Est. 280–290 km/h</b></div>
-                <div><small>WEIGHT</small><b>1,285 kg</b></div>
+          <div class="garage-list" id="garage-list">
+            <article class="car-feature" id="porsche-911-gt3-r" aria-labelledby="porsche-911-gt3-r-title">
+              <div class="car-photo">
+                <img src="assets/images/cars/porsche-911-gt3-r.jpg" width="2500" height="1667" alt="Porsche 911 GT3 R endurance race car" loading="lazy" decoding="async">
               </div>
-              <p class="note">2018 model data. Power and weight vary with Balance of Performance; maximum speed is estimated.</p>
-            </div>
-          </article>
+              <div class="car-info">
+                <p class="car-driver"><span>DRIVER</span> <strong>Uros</strong></p>
+                <h3 id="porsche-911-gt3-r-title">Porsche 911 GT3 R</h3>
+                <p class="muted car-engine">six-cylinder boxer · 4,194 cm³ (4.2 litres)</p>
+                <div class="spec-grid">
+                  <div><small>CLASS</small><b>GT3 / Endurance</b></div>
+                  <div><small>POWER</small><b>565 PS (416 kW)</b></div>
+                  <div><small>TOP SPEED</small><b>Approximately 290–300 km/h</b></div>
+                  <div><small>WEIGHT</small><b>1,265 kg</b></div>
+                </div>
+              </div>
+              <details class="car-specs">
+                <summary class="car-specs-toggle"><span>More technical specifications</span><span class="crew-icon" aria-hidden="true"></span></summary>
+                <div class="car-specs-body">
+                  <table class="car-spec-table" aria-label="Porsche 911 GT3 R additional technical specifications">
+                    <thead><tr><th scope="col">Parameter</th><th scope="col">Specification</th></tr></thead>
+                    <tbody>
+                      <tr><th scope="row">Engine</th><td>six-cylinder boxer</td></tr>
+                      <tr><th scope="row">Engine displacement</th><td>4,194 cm³ (4.2 litres)</td></tr>
+                      <tr><th scope="row">Maximum engine speed</th><td>9,250 rpm</td></tr>
+                      <tr><th scope="row">Transmission</th><td>6-speed sequential racing gearbox</td></tr>
+                      <tr><th scope="row">Drive system</th><td>Rear-wheel drive</td></tr>
+                      <tr><th scope="row">Power-to-weight ratio</th><td>447 PS/tonne</td></tr>
+                      <tr><th scope="row">Length</th><td>4,619 mm</td></tr>
+                      <tr><th scope="row">Width</th><td>2,050 mm (rear axle)</td></tr>
+                      <tr><th scope="row">Wheelbase</th><td>2,507 mm</td></tr>
+                    </tbody>
+                  </table>
+                </div>
+              </details>
+            </article>
+            <article class="car-feature" id="ferrari-296-gt3-evo" aria-labelledby="ferrari-296-gt3-evo-title">
+              <div class="car-photo">
+                <img src="assets/images/cars/ferrari-296-gt3-evo.jpg" width="1024" height="683" alt="Ferrari 296 GT3 Evo endurance race car" loading="lazy" decoding="async">
+              </div>
+              <div class="car-info">
+                <p class="car-driver"><span>DRIVER</span> <strong>Joan</strong></p>
+                <h3 id="ferrari-296-gt3-evo-title">Ferrari 296 GT3 Evo</h3>
+                <p class="muted car-engine">120° V6 twin-turbo · 2,992 cm³ (3.0 litres)</p>
+                <div class="spec-grid">
+                  <div><small>CLASS</small><b>GT3 / Endurance</b></div>
+                  <div><small>POWER</small><b>Approximately 600 hp (447 kW)</b></div>
+                  <div><small>TOP SPEED</small><b>Approximately 300 km/h</b></div>
+                  <div><small>WEIGHT</small><b>1,250 kg (dry weight)</b></div>
+                </div>
+              </div>
+              <details class="car-specs">
+                <summary class="car-specs-toggle"><span>More technical specifications</span><span class="crew-icon" aria-hidden="true"></span></summary>
+                <div class="car-specs-body">
+                  <table class="car-spec-table" aria-label="Ferrari 296 GT3 Evo additional technical specifications">
+                    <thead><tr><th scope="col">Parameter</th><th scope="col">Specification</th></tr></thead>
+                    <tbody>
+                      <tr><th scope="row">Engine</th><td>120° V6 twin-turbo</td></tr>
+                      <tr><th scope="row">Engine displacement</th><td>2,992 cm³ (3.0 litres)</td></tr>
+                      <tr><th scope="row">Maximum power at</th><td>7,250 rpm</td></tr>
+                      <tr><th scope="row">Maximum torque</th><td>710 Nm at 5,500 rpm</td></tr>
+                      <tr><th scope="row">Transmission</th><td>6-speed sequential racing gearbox</td></tr>
+                      <tr><th scope="row">Drive system</th><td>Rear-wheel drive</td></tr>
+                      <tr><th scope="row">Power-to-weight ratio</th><td>480 hp/tonne</td></tr>
+                      <tr><th scope="row">Width</th><td>2,050 mm</td></tr>
+                      <tr><th scope="row">Wheelbase</th><td>2,660 mm</td></tr>
+                    </tbody>
+                  </table>
+                </div>
+              </details>
+            </article>
+            <article class="car-feature" id="featured-car" aria-labelledby="nissan-gt-r-nismo-gt3-title">
+              <div class="car-photo">
+                <img src="assets/images/cars/nissan-gt-r-nismo-gt3.jpg" width="5160" height="3440" alt="Nissan GT-R NISMO GT3 endurance race car" loading="lazy" decoding="async">
+              </div>
+              <div class="car-info">
+                <p class="car-driver"><span>DRIVER</span> <strong>Papa</strong></p>
+                <h3 id="nissan-gt-r-nismo-gt3-title">Nissan GT-R NISMO GT3</h3>
+                <p class="muted car-engine">60° V6 twin-turbo · 3,799 cm³ (3.8 litres) · VR38DETT</p>
+                <div class="spec-grid">
+                  <div><small>CLASS</small><b>GT3 / Endurance</b></div>
+                  <div><small>POWER</small><b>Over 550 PS (405 kW)</b></div>
+                  <div><small>TOP SPEED</small><b>Approximately 280–290 km/h (estimated)</b></div>
+                  <div><small>WEIGHT</small><b>1,285 kg</b></div>
+                </div>
+              </div>
+              <details class="car-specs">
+                <summary class="car-specs-toggle"><span>More technical specifications</span><span class="crew-icon" aria-hidden="true"></span></summary>
+                <div class="car-specs-body">
+                  <table class="car-spec-table" aria-label="Nissan GT-R NISMO GT3 additional technical specifications">
+                    <thead><tr><th scope="col">Parameter</th><th scope="col">Specification</th></tr></thead>
+                    <tbody>
+                      <tr><th scope="row">Engine code</th><td>VR38DETT</td></tr>
+                      <tr><th scope="row">Engine configuration</th><td>60° V6 twin-turbo</td></tr>
+                      <tr><th scope="row">Engine displacement</th><td>3,799 cm³ (3.8 litres)</td></tr>
+                      <tr><th scope="row">Maximum power at</th><td>6,500 rpm</td></tr>
+                      <tr><th scope="row">Maximum torque</th><td>Over 637 Nm at 5,000 rpm</td></tr>
+                      <tr><th scope="row">Transmission</th><td>6-speed sequential racing gearbox</td></tr>
+                      <tr><th scope="row">Drive system</th><td>Rear-wheel drive</td></tr>
+                      <tr><th scope="row">Power-to-weight ratio</th><td>Approximately 428 PS/tonne</td></tr>
+                      <tr><th scope="row">Length</th><td>4,832 mm</td></tr>
+                      <tr><th scope="row">Width</th><td>2,036 mm</td></tr>
+                      <tr><th scope="row">Wheelbase</th><td>2,817 mm</td></tr>
+                      <tr><th scope="row">Seats</th><td>1</td></tr>
+                    </tbody>
+                  </table>
+                </div>
+              </details>
+            </article>
+            <article class="car-feature" id="mercedes-amg-gt3" aria-labelledby="mercedes-amg-gt3-title">
+              <div class="car-photo">
+                <img src="assets/images/cars/mercedes-amg-gt3.jpg" width="1000" height="666" alt="Mercedes-AMG GT3 endurance race car" loading="lazy" decoding="async">
+              </div>
+              <div class="car-info">
+                <p class="car-driver"><span>DRIVER</span> <strong>Tim</strong></p>
+                <h3 id="mercedes-amg-gt3-title">Mercedes-AMG GT3</h3>
+                <p class="muted car-engine">Naturally aspirated V8 · 6,208 cm³ (6.3 litres nominal) · M159</p>
+                <div class="spec-grid">
+                  <div><small>CLASS</small><b>GT3 / Endurance</b></div>
+                  <div><small>POWER</small><b>550 PS (404 kW)</b></div>
+                  <div><small>TOP SPEED</small><b>Approximately 300–305 km/h</b></div>
+                  <div><small>WEIGHT</small><b>1,285 kg</b></div>
+                </div>
+              </div>
+              <details class="car-specs">
+                <summary class="car-specs-toggle"><span>More technical specifications</span><span class="crew-icon" aria-hidden="true"></span></summary>
+                <div class="car-specs-body">
+                  <table class="car-spec-table" aria-label="Mercedes-AMG GT3 additional technical specifications">
+                    <thead><tr><th scope="col">Parameter</th><th scope="col">Specification</th></tr></thead>
+                    <tbody>
+                      <tr><th scope="row">Engine code</th><td>M159</td></tr>
+                      <tr><th scope="row">Engine configuration</th><td>Naturally aspirated V8</td></tr>
+                      <tr><th scope="row">Engine displacement</th><td>6,208 cm³ (6.3 litres nominal)</td></tr>
+                      <tr><th scope="row">Maximum torque</th><td>650 Nm</td></tr>
+                      <tr><th scope="row">Acceleration 0–100 km/h</th><td>3.0 seconds</td></tr>
+                      <tr><th scope="row">Transmission</th><td>6-speed sequential racing gearbox</td></tr>
+                      <tr><th scope="row">Drive system</th><td>Rear-wheel drive</td></tr>
+                      <tr><th scope="row">Power-to-weight ratio</th><td>428 PS/tonne</td></tr>
+                      <tr><th scope="row">Length</th><td>4,746 mm</td></tr>
+                      <tr><th scope="row">Width</th><td>2,049 mm</td></tr>
+                      <tr><th scope="row">Height</th><td>1,238 mm</td></tr>
+                      <tr><th scope="row">Fuel tank capacity</th><td>120 litres</td></tr>
+                      <tr><th scope="row">Seats</th><td>1</td></tr>
+                    </tbody>
+                  </table>
+                </div>
+              </details>
+            </article>
+            <article class="car-feature" id="aston-martin-vantage-gt3" aria-labelledby="aston-martin-vantage-gt3-title">
+              <div class="car-photo">
+                <img src="assets/images/cars/aston-martin-vantage-gt3.jpg" width="1756" height="1052" alt="Aston Martin Vantage GT3 endurance race car" loading="lazy" decoding="async">
+              </div>
+              <div class="car-info">
+                <p class="car-driver"><span>DRIVER</span> <strong>Richard</strong></p>
+                <h3 id="aston-martin-vantage-gt3-title">Aston Martin Vantage GT3</h3>
+                <p class="muted car-engine">V8 twin-turbo · 3,982 cm³ (4.0 litres)</p>
+                <div class="spec-grid">
+                  <div><small>CLASS</small><b>GT3 / Endurance</b></div>
+                  <div><small>POWER</small><b>Over 536 hp (400 kW)</b></div>
+                  <div><small>TOP SPEED</small><b>Approximately 300 km/h</b></div>
+                  <div><small>WEIGHT</small><b>1,265 kg</b></div>
+                </div>
+              </div>
+              <details class="car-specs">
+                <summary class="car-specs-toggle"><span>More technical specifications</span><span class="crew-icon" aria-hidden="true"></span></summary>
+                <div class="car-specs-body">
+                  <table class="car-spec-table" aria-label="Aston Martin Vantage GT3 additional technical specifications">
+                    <thead><tr><th scope="col">Parameter</th><th scope="col">Specification</th></tr></thead>
+                    <tbody>
+                      <tr><th scope="row">Engine configuration</th><td>V8 twin-turbo</td></tr>
+                      <tr><th scope="row">Engine displacement</th><td>3,982 cm³ (4.0 litres)</td></tr>
+                      <tr><th scope="row">Maximum torque</th><td>Over 700 Nm</td></tr>
+                      <tr><th scope="row">Transmission</th><td>6-speed Xtrac sequential racing gearbox</td></tr>
+                      <tr><th scope="row">Drive system</th><td>Rear-wheel drive</td></tr>
+                      <tr><th scope="row">Power-to-weight ratio</th><td>Approximately 424 hp/tonne</td></tr>
+                      <tr><th scope="row">Length</th><td>4,495 mm</td></tr>
+                      <tr><th scope="row">Width</th><td>2,045 mm</td></tr>
+                      <tr><th scope="row">Wheelbase</th><td>2,705 mm</td></tr>
+                      <tr><th scope="row">Fuel tank capacity</th><td>120 litres</td></tr>
+                      <tr><th scope="row">Seats</th><td>1</td></tr>
+                    </tbody>
+                  </table>
+                </div>
+              </details>
+            </article>
+            <p class="garage-note">Specifications are taken from our team’s garage document. Actual GT3 power and weight may vary with Balance of Performance (BoP), and top speeds depend on setup and track conditions. Approximate values are estimates.</p>
+          </div>
         </details>
       </div>
     </section>
@@ -164,6 +334,6 @@
   </main>
 
   <footer><a class="brand footer-brand" href="#home" aria-label="Richard Race Team home"><span class="brand-logo-crop"><img src="assets/images/branding/richard-race-team-logo.png" width="2172" height="724" alt="Richard Race Team"></span></a><span>© 2026 RICHARD RACE TEAM · CONCEPT PROJECT</span><a href="#home">BACK TO TOP ↑</a></footer>
-  <script src="js/main.js?v=2" defer></script>
+  <script src="js/main.js?v=4" defer></script>
 </body>
 </html>
