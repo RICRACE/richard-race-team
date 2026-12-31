@@ -1,0 +1,11 @@
+# Local/private project files — never upload to the public website
+.DS_Store
+Thumbs.db
+*.zip
+*.docx
+/private/
+/private-team/
+/private-team*/
+/reference/
+/garage/
+personal-data.txt
