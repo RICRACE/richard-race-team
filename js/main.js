@@ -16,7 +16,7 @@ if (toggle && nav) {
   toggle.addEventListener("click", () => {
     setOpen(toggle.getAttribute("aria-expanded") !== "true");
   });
-  nav.querySelectorAll("a").forEach((link) => {
+  nav.querySelectorAll("a, button").forEach((link) => {
     link.addEventListener("click", () => setOpen(false));
   });
   document.addEventListener("keydown", (event) => {
@@ -26,4 +26,25 @@ if (toggle && nav) {
     }
   });
   mobile.addEventListener("change", () => setOpen(false));
+}
+
+// Keep the navigation CAR button and the native garage disclosure in sync.
+// A second press closes the exact same car. The summary also works without JS.
+const carButton = document.querySelector("#nav-car-toggle");
+const garageDetails = document.querySelector("#garage-details");
+const garageSection = document.querySelector("#cars");
+
+if (carButton && garageDetails && garageSection) {
+  const syncCar = () => {
+    carButton.setAttribute("aria-expanded", String(garageDetails.open));
+  };
+  syncCar();
+  garageDetails.addEventListener("toggle", syncCar);
+  carButton.addEventListener("click", () => {
+    garageDetails.open = !garageDetails.open;
+    syncCar();
+    if (garageDetails.open) {
+      garageSection.scrollIntoView({ block: "start" });
+    }
+  });
 }

@@ -1,26 +1,34 @@
-# Richard Racing — Virtual Motorsport Team
+# Richard Race Team
 
-A responsive static website for the repository `RICRACE/richard-race-team`. No installation, backend, or build command is required.
+A static virtual motorsport website. It needs no installation or build step.
 
-## Publish with GitHub Pages
+## Step 02 — logo and first garage car
 
-1. Extract the ZIP file. Upload its contents, not the ZIP or an enclosing folder, to the root of the existing GitHub repository. Replace the starter README if prompted.
-2. Check that `index.html`, `css/style.css`, and `js/main.js` appear at the correct paths in the repository.
-3. Commit the upload to the `main` branch.
-4. Open repository Settings → Pages.
-5. Under Build and deployment, select Deploy from a branch. Choose `main` and `/(root)`, then Save.
-6. Wait for GitHub to show the published website URL. The expected project URL is https://ricrace.github.io/richard-race-team/.
+- The original red-and-black logo lives at `assets/images/branding/richard-race-team-logo.png` and is used in the header, the full home banner and the footer.
+- The CAR navigation button opens the garage and shows the Nissan GT-R NISMO GT3. Press CAR again to hide it. The garage's own CAR control also opens and closes the same car.
+- The original team, championship and results sections are unchanged.
 
-GitHub guide: https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site
+## How to update GitHub
 
-## Files
+1. Extract this ZIP into a new local folder. Open `index.html` for a local preview.
+2. Go to [RICRACE/richard-race-team](https://github.com/RICRACE/richard-race-team) and sign in.
+3. From the repository root, choose **Add file → Upload files**. Drag the extracted `index.html`, `README.md`, `css`, `js`, and `assets` folders/files (not the ZIP or the enclosing folder). Preserve their paths; overwrite same-name files.
+4. Commit to main (or merge a pull request if main is protected). Suggested message: "Step 02: fix logo and add garage CAR toggle".
+5. Wait for GitHub Pages to finish the deployment, then visit https://ricrace.github.io/richard-race-team/ and refresh.
+6. Test: logo at the top and bottom, CAR → car appears, CAR → car disappears.
 
-- `index.html`: website content, navigation and page sections
-- `css/style.css`: responsive layout, colors, typography
-- `js/main.js`: mobile navigation and keyboard controls
+The root-level duplicate `rrt logo.png` is no longer used. If it exists in the online repository, you can remove the duplicate after verifying the new branding image works.
 
-## Content to confirm
+## Folder structure
 
-The team profiles, car illustration, example calendar and empty results table are starter content. Confirm the actual team, vehicles, events and approved images before treating the site as official. No contact email is included until a valid team email is provided. Do not publish private information.
+```
+index.html
+README.md
+css/style.css
+js/main.js
+assets/images/branding/richard-race-team-logo.png
+assets/images/cars/
+assets/images/crew/
+```
 
-The design uses Google Fonts when available with local font fallbacks. All site paths are relative so the site works on a GitHub Pages project URL.
+Do not upload the garage reference documents or the private-team folder from the original ZIP. They are unchanged in the original attachment and in the separate reference package from the previous step. GitHub's browser upload does not automatically delete old files or apply the local gitignore, so check that no private material is in the public repository. The remaining car and crew photos are staged for future steps; confirm their public-use rights before publishing them.

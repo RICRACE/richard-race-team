@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Richard Race Team — a virtual motorsport team.">
   <title>Richard Race Team | Virtual Motorsport Team</title>
-  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/style.css?v=2">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -15,7 +15,7 @@
     </a>
     <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="nav">☰</button>
     <nav class="nav" id="nav" aria-label="Main navigation">
-      <a href="#team">TEAM</a><a href="#cars">CARS</a><a href="#championship">CHAMPIONSHIP</a><a href="#results">RESULTS</a>
+      <a href="#team">TEAM</a><button class="nav-car-toggle" type="button" id="nav-car-toggle" aria-expanded="false" aria-controls="featured-car">CAR</button><a href="#championship">CHAMPIONSHIP</a><a href="#results">RESULTS</a>
     </nav>
   </header>
 
@@ -55,13 +55,31 @@
     <section class="cars-section" id="cars">
       <div class="section">
         <div class="section-heading"><div><p class="eyebrow">THE MACHINES</p><h2>OUR GARAGE</h2></div><span class="section-number">02 / CARS</span></div>
-        <div class="car-feature">
-          <div class="car-art" role="img" aria-label="Concept illustration of a GT racing car"><div class="car-number">07</div><div class="car-silhouette">GT</div><span>GARAGE / 001</span></div>
-          <div class="car-info"><p class="eyebrow">FEATURED CAR · DEMO ENTRY</p><h3>GT Racing Machine</h3><p class="muted">A placeholder vehicle profile. Add a real model and verify its technical specifications before publishing.</p>
-            <div class="spec-grid"><div><small>CLASS</small><b>GT</b></div><div><small>POWER</small><b>—</b></div><div><small>TOP SPEED</small><b>—</b></div><div><small>WEIGHT</small><b>—</b></div></div>
-            <a class="text-link" href="#championship">EXPLORE OUR RACING →</a>
-          </div>
-        </div>
+        <details class="garage-details" id="garage-details">
+          <summary class="garage-toggle">
+            <span>CAR</span>
+            <span class="garage-toggle-label when-closed">Show car</span>
+            <span class="garage-toggle-label when-open">Hide car</span>
+            <span class="garage-toggle-icon" aria-hidden="true">+</span>
+          </summary>
+          <article class="car-feature" id="featured-car">
+            <div class="car-photo">
+              <img src="assets/images/cars/nissan-gt-r-nismo-gt3.jpg" width="5160" height="3440" alt="Nissan GT-R NISMO GT3 endurance race car" loading="lazy">
+            </div>
+            <div class="car-info">
+              <p class="eyebrow">NISSAN NISMO · 2018</p>
+              <h3>Nissan GT-R NISMO GT3</h3>
+              <p class="muted">A 3.8-litre VR38DETT twin-turbo V6, a sequential gearbox and rear-wheel drive.</p>
+              <div class="spec-grid">
+                <div><small>CLASS</small><b>GT3 / Endurance</b></div>
+                <div><small>POWER</small><b>Over 550 PS</b></div>
+                <div><small>TOP SPEED</small><b>Est. 280–290 km/h</b></div>
+                <div><small>WEIGHT</small><b>1,285 kg</b></div>
+              </div>
+              <p class="note">2018 model data. Power and weight vary with Balance of Performance; maximum speed is estimated.</p>
+            </div>
+          </article>
+        </details>
       </div>
     </section>
 
@@ -92,6 +110,6 @@
   </main>
 
   <footer><a class="brand footer-brand" href="#home" aria-label="Richard Race Team home"><span class="brand-logo-crop"><img src="assets/images/branding/richard-race-team-logo.png" width="2172" height="724" alt="Richard Race Team"></span></a><span>© 2026 RICHARD RACE TEAM · CONCEPT PROJECT</span><a href="#home">BACK TO TOP ↑</a></footer>
-  <script src="js/main.js" defer></script>
+  <script src="js/main.js?v=2" defer></script>
 </body>
 </html>

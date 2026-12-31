@@ -47,3 +47,133 @@ th, td { white-space: normal; }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
 }
+
+/* Richard Race Team branding — reuse the original, uncropped banner image.
+   The compact header/footer show only the lettering using CSS clipping. */
+.site-header, footer { background: #000; }
+.brand { flex-shrink: 0; }
+.brand-logo-crop {
+  display: block;
+  width: clamp(184px, 24vw, 300px);
+  aspect-ratio: 5.75 / 1;
+  overflow: hidden;
+}
+.brand-logo-crop img { display: block; width: 100%; height: auto; }
+.footer-brand .brand-logo-crop { width: min(250px, 100%); }
+.hero {
+  min-height: 0;
+  padding: 34px 7vw 64px;
+  background: #000;
+}
+.hero:after { display: none; }
+.hero-banner { max-width: 1500px; margin: 0 auto 30px; }
+.hero-banner img { display: block; width: 100%; height: auto; }
+.hero-content {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1.3fr 1fr;
+  align-items: end;
+  gap: 32px;
+}
+.hero h1 { font-size: clamp(48px, 7.4vw, 100px); }
+.hero-action { padding-bottom: 5px; }
+.hero-copy { margin: 0 0 20px; }
+@media (max-width: 950px) {
+  .site-header { padding-left: 4vw; padding-right: 4vw; }
+  .nav { gap: 18px; }
+}
+@media (max-width: 760px) {
+  .brand-logo-crop { width: min(62vw, 260px); }
+  .hero { padding: 28px 6vw 48px; }
+  .hero-banner { margin-bottom: 28px; }
+  .hero-content { grid-template-columns: 1fr; gap: 18px; }
+  .hero h1 { font-size: clamp(44px, 11vw, 78px); }
+  .hero-copy { margin-top: 0; }
+}
+
+
+/* Step 02: accessible CAR control and collapsible garage card. */
+.site-header {
+  position: sticky;
+  top: 0;
+}
+#team, #cars, #championship, #results, #home, #main {
+  scroll-margin-top: 100px;
+}
+.nav { align-items: center; }
+.nav-car-toggle {
+  background: none;
+  border: 0;
+  padding: 0;
+  color: #c4c9cf;
+  cursor: pointer;
+  font: inherit;
+  font-size: 10px;
+  letter-spacing: 2px;
+  font-weight: 700;
+  text-align: left;
+}
+.nav-car-toggle:hover, .nav-car-toggle[aria-expanded="true"] {
+  color: var(--red);
+}
+.garage-details {
+  background: #191e24;
+  border: 1px solid #ffffff14;
+}
+.garage-toggle {
+  min-height: 58px;
+  padding: 16px 22px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  cursor: pointer;
+  list-style: none;
+  font-size: 13px;
+  letter-spacing: 1.5px;
+  font-weight: 800;
+  color: #fff;
+  background: #222831;
+}
+.garage-toggle::-webkit-details-marker { display: none; }
+.garage-toggle:hover { background: #2b323b; }
+.garage-toggle-label {
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0;
+  color: #b7bfc9;
+}
+.garage-toggle-icon {
+  margin-left: auto;
+  font-size: 24px;
+  line-height: 1;
+  color: var(--red);
+}
+.garage-details .when-open { display: none; }
+.garage-details[open] .when-open { display: inline; }
+.garage-details[open] .when-closed { display: none; }
+.garage-details[open] .garage-toggle-icon { transform: rotate(45deg); }
+.garage-details:not([open]) > .car-feature { display: none; }
+.garage-details[open] .garage-toggle { border-bottom: 1px solid #ffffff15; }
+.car-photo {
+  min-width: 0;
+  background: #101319;
+  display: grid;
+  place-items: center;
+}
+.car-photo img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 500px;
+  object-fit: contain;
+}
+.car-info .note { margin-bottom: 0; }
+@media (max-width: 760px) {
+  .nav { align-items: stretch; }
+  .nav-car-toggle { min-height: 44px; padding: 8px 0; }
+  .spec-grid { gap: 12px; }
+  .spec-grid b { font-size: 19px; }
+  .garage-toggle { padding: 14px 18px; }
+}
